@@ -137,11 +137,11 @@ This assignment is based on [Lab 7 - Raster Operations](https://github.com/templ
 
 Details forthcoming.
 
-### Assignment 3: Analaysis Pipelines (20 points)
+### Assignment 3: Analysis Pipelines (20 points)
 
 For this assignment, you will perform a more complex analysis of your own design in a Jupyter notebook which, broadly, accomplishes the following:
 
-1. Access data remotely, either via API or download and unzip.
+1. Access data remotely, either via API or download and unzip programmatically.
 2. Perform geospatial analysis using geopandas, rasterio, PySAL, or other Python packages. Common geospatial operations such as buffering, nearest neighbor, zonal statistics, etc., can be considered.
 3. Create post-processing output: this could include maps, tables, and should include a narrative discussion of the results.
 
