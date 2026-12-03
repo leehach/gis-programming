@@ -154,7 +154,26 @@ Thus, the notebook should implement a full analysis pipeline including from data
 
 #### Evaluation
 
-Details forthcoming.
+**Part A** (10 points)
+
+Up to 10 points will be awarded for the report itself. This includes presenting an interesting geospatial problem, providing background or motivating needs, explaining the steps that are being done in the analysis, and discussing the outcome or results. Note that you do not need a literature review, and this is not an empirical research paper. It should explain a well-motivated problem, the sources of the data to solve it, and the methods used to solve it.
+
+Evaluation will be holistic. The important question is, at the end, does the reader know what you did and why and how you did it.
+
+**Part B** (10 points)
+
+Up to 10 points will be awarded for the coding itself.
+
+Notebooks allow you to show your work as you go. However, do not display the contents of every data frame that you load. This is a common data science notebook habit that I find just clutters up the notebook with unnecessary output. Perhaps display a few columns that will be of interest to your audience. *DO* consider displaying the spatial layers that you load, either individually, or showing all of them on one map (layered appropriately) once they are loaded.
+
+Do show intermediate layers as you create them so that the reader can follow along with your analysis.
+
+Evaluation:
+
+* (2 points) Load all data from online repositories or APIs.
+* (3 points) Demonstrate a variety of geospatial processing techniques, coherently chained, in your analysis.
+* (3 points) Display maps of input data, intermediate products, and final results.
+* (2 points) Demonstrate good code style. This includes following course coding conventions throughout. This also includes adequate code comments, but much of your explanatory text will be in the markdown rather than code comments. Code comments should be short one lines indicating what a code block does or otherwise clarifying the code itself, not explaining the analysis. Overall, how readable and usable is this code?
 
 ## Student-Led Python Package Tutorials
 
